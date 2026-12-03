@@ -14,6 +14,7 @@
 | Сети и веб-серверы | [Сети, DNS и HTTP](networking/Networks-DNS-HTTP.md), [Nginx](networking/Nginx.md), [iptables](networking/Iptables.md), [UFW](networking/Ufw.md), [nftables](networking/Nftables.md), [Samba](networking/Samba.md)                                                                                                                   |
 | Инструменты сборки | [GNU Make](build-tools/Make.md), [CMake](build-tools/CMake.md), [Cargo](build-tools/Cargo.md)                                                                                                                                                                                                                                       |
 | Контроль версий    | [Git](version-control/Git.md)                                                                                                                                                                                                                                                                                                       |
+| Бейджи для README  | [Shields.io](badges/Shields.md), [Badgen](badges/Badgen.md) |
 | Оформление         | [Шаблон для новых шпаргалок](docs/PROMT.md)                                                                                                                                                                                                                                                                                         |
 | AI                 | [Работа с llama.cpp](ai/llama.md)                                                                                                                                                                                                                                                                                                   |
 
@@ -23,7 +24,10 @@
 .
 ├── README.md
 ├── ai/
-│   ├── llama.md
+│   └── llama.md
+├── badges/
+│   ├── Badgen.md
+│   └── Shields.md
 ├── build-tools/
 │   ├── CMake.md
 │   ├── Cargo.md
